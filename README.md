@@ -26,6 +26,11 @@ Visit http://localhost:3000 to see the dashboard.
 - **Next.js Frontend**: Fetches data and renders multi-line chart with Price, SMA_5, and SMA_10
 - **Ribbon Logic**: Visual indicator shows Green when SMA_5 > SMA_10 (Bullish), Red otherwise (Bearish)
 - **Real-time Updates**: Refresh button to get new market data
+- **Freemium Model**: 
+  - **Locked State**: Last 20 data points are hidden by default for free users
+  - **Subscribe Overlay**: Professional overlay with "Subscribe to Unlock" CTA over locked area
+  - **Instant Unlock**: "Simulate Payment" button reveals full data without page reload
+  - **Premium Status**: Visual indicator when premium is active
 - **Clean Architecture**: No over-engineering - just the essentials
 
 ## API Endpoints
@@ -39,3 +44,8 @@ Visit http://localhost:3000 to see the dashboard.
 - Legend for all three lines (Price, SMA 5, SMA 10)
 - Responsive design
 - Ribbon color indicator at the top
+- **Freemium Logic**: 
+  - Free users see truncated data (first 30 of 50 data points)
+  - Locked area overlay with blur effect and professional CTA
+  - Instant premium upgrade simulation
+  - Smooth state transitions without page reload
